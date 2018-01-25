@@ -5,3 +5,4 @@
 * [ ] adding DAG to graph-dsl
 * [ ] upgrading groovy in nixos
 * [ ] using graph-dsl in groovysh
+* [ ] compare functional programming in groovy and java
